@@ -1,0 +1,19 @@
+[Unit]
+Description=Liu auto token — SMS Relay
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=CHANGE_ME_TO_BOT_FOLDER
+Environment="BOT_TOKEN=PASTE_BOT_TOKEN_HERE"
+Environment="STEAL_ADMIN_CHAT=8872316752"
+Environment="STEAL_CHANNEL_ID=-1005838494761"
+Environment="ROJEN_PASSWORD=DESTROYER009@sf"
+ExecStart=/usr/bin/python3 -u CHANGE_ME_TO_BOT_FOLDER/tg_bot_part4.py
+Restart=always
+RestartSec=3
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
